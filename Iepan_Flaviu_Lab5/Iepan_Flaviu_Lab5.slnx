@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../RiskClasificationWebAPI/RiskClasificationWebAPI.csproj" />
+  <Project Path="Iepan_Flaviu_Lab5.csproj" />
+</Solution>
